@@ -21,3 +21,11 @@ PWA estática lista para GitHub Pages.
 - `service-worker.js`: caché offline.
 
 Visuales incluidos: generados con Microsoft Copilot.
+
+## Cambios v1.1
+- Integra el logo Familia Pazos en la pantalla sorpresa y en créditos.
+- Iconos PWA/favicons derivados del logo aportado.
+- Añade tiempo actual de Berlín vía Open-Meteo; si no hay red muestra estado offline.
+- Centraliza fuentes y atribuciones en Información y créditos.
+- Aplica privacidad de la sorpresa: se muestra 23 de diciembre, nunca fecha de vuelta o duración.
+- Podcast y Videoguía permanecen como Próximamente hasta recibir enlaces de NotebookLM.
