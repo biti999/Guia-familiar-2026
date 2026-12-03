@@ -29,3 +29,11 @@ Visuales incluidos: generados con Microsoft Copilot.
 - Centraliza fuentes y atribuciones en Información y créditos.
 - Aplica privacidad de la sorpresa: se muestra 23 de diciembre, nunca fecha de vuelta o duración.
 - Podcast y Videoguía permanecen como Próximamente hasta recibir enlaces de NotebookLM.
+
+## Cambios v1.2
+- Gastronomía ampliada a 10 platos/bebidas con fotografía propia.
+- Alemán turístico ampliado por situaciones.
+- Historia de Berlín ampliada a nueve periodos explicativos.
+- Transporte ampliado: U-Bahn, S-Bahn, tranvía, bus, regional/FEX, zonas y mapas BVG.
+- Contexto histórico ampliado en el apartado Qué es de los 15 puntos de interés.
+- Podcast y Videoguía siguen pendientes de enlaces de NotebookLM.
