@@ -37,3 +37,10 @@ Visuales incluidos: generados con Microsoft Copilot.
 - Transporte ampliado: U-Bahn, S-Bahn, tranvía, bus, regional/FEX, zonas y mapas BVG.
 - Contexto histórico ampliado en el apartado Qué es de los 15 puntos de interés.
 - Podcast y Videoguía siguen pendientes de enlaces de NotebookLM.
+
+## Cambios v1.3
+- "Berlín en dos minutos" pasa a "Berlín · Conoce la ciudad".
+- Nueva lectura larga para el vuelo: carácter de Berlín, orientación, barrios, visitas adicionales, cultura, ocio, zonas verdes, gastronomía, deporte, cine y 15 curiosidades.
+- Índice interno navegable en la ficha de Berlín.
+- Texto de créditos personalizado: Diseño creado por Victor para el viaje Navideño Sorpresa de 2026.
+- Podcast y Videoguía siguen pendientes de enlaces de NotebookLM.
