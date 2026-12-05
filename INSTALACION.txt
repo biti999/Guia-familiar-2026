@@ -1,0 +1,8 @@
+V1.5 DE PRUEBAS - INSTALACION
+1. Extrae el paquete BASE en una carpeta nueva.
+2. Extrae todos los paquetes MEDIA en ESA MISMA carpeta. Deben quedar media/audio/audio_01.m4a ... audio_08.m4a y media/video/video_01.mp4 ... video_08.mp4.
+3. Sube el CONTENIDO de la carpeta reunida al repositorio Guia-familiar-2026, no los ZIP.
+4. Usa GitHub Desktop o Git local para los archivos multimedia grandes.
+5. Comprueba Actions de GitHub Pages y prueba en incógnito primero.
+6. En el móvil: abre un podcast/vídeo y pulsa Guardar offline con Wi-Fi; luego prueba en modo avión.
+7. La versión anterior estable debe conservarse en una rama o copia antes de sustituirla.
