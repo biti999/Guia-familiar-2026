@@ -1,12 +1,9 @@
-V1.7 - PARCHE SOBRE LA V1.6 PUBLICADA
+V1.7 SIN PYTHON
 
-1. En tu ordenador, usa la carpeta completa de la web V1.6 (con index.html y service-worker.js).
-2. Extrae este ZIP DENTRO de esa carpeta, conservando las subcarpetas assets/covers.
-3. Ejecuta INSTALAR_V17.py con Python 3, en esa carpeta. Este paso añade el juego y las portadas sin sustituir tus archivos V1.6.
-4. Sube a GitHub los archivos nuevos (pazos-adventure.js, pazos-adventure.css, assets/covers/*) y los dos modificados (index.html, service-worker.js).
-5. Conserva todos los archivos y carpetas multimedia que ya funcionan. No borres media/.
-6. Comprueba primero en incógnito y luego en la PWA instalada. Haz una prueba en modo avión antes de compartirla.
+Sube a la raiz de GitHub los archivos index.html, service-worker.js, pazos-adventure.js, pazos-adventure.css y la carpeta assets/covers con sus 16 imagenes. No borres ni sustituyas app.js, data.js, media.js, quiz-data.js, styles.css ni media/.
 
-La V1.7 es una candidata de pruebas: el juego usa Canvas 2D y guarda selfie localmente en IndexedDB. No se ha probado en Safari y Android reales.
+Este paquete se ha preparado sobre el index.html y service-worker.js disponibles de la base V1.5. Si tu V1.6 tiene cambios adicionales en esos dos archivos, comprueba antes de sustituirlos para no perderlos.
+
+La version V1.7 incluye el juego con 7 niveles, selfie local y portadas multimedia. Comprueba el modo avion en el movil antes de compartir con la familia.
 
 Visual in this file was generated with Microsoft Copilot.
