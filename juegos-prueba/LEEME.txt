@@ -1,0 +1,24 @@
+PAZOS ADVENTURE IN BERLIN - COMPARATIVA DE DOS JUEGOS
+
+Este ZIP contiene dos versiones independientes jugables:
+- plataformas.html: plataformas 2.5D
+- rpg-cenital.html: RPG cenital
+- index.html: selector entre ambas
+
+Cada versión tiene siete capítulos, coleccionables, obstáculos, pregunta final de capítulo, progresión, tres dificultades, selfie local en IndexedDB, guardado independiente en localStorage, controles táctiles y teclado, pantalla completa donde lo permite el navegador y final Gobolen/Caldopu.
+
+INSTALACIÓN SIN PYTHON
+1. Descomprime todo el ZIP.
+2. En GitHub crea una carpeta 'juegos-prueba' en tu repositorio de Guia-familiar-2026.
+3. Sube el contenido de este ZIP DENTRO de esa carpeta, sin cambiar nombres ni rutas.
+4. Abre https://biti999.github.io/Guia-familiar-2026/juegos-prueba/
+5. Abre ambas versiones desde el selector. No sustituyas la Home ni el juego anterior hasta elegir.
+6. Carga una vez con conexión; luego activa modo avión y prueba. La PWA cachea los 14 fondos y el código.
+
+NOTAS HONESTAS
+- Se trata de dos versiones jugables de evaluación, no un juego comercial terminado. Los 7 capítulos están disponibles, pero comparten un motor y un bucle de misión con variaciones visuales, no son siete campañas con mecánicas totalmente distintas.
+- Los fondos son ilustraciones generadas, estiradas para ajustarse al lienzo, y pueden presentar deformaciones. Se debe refinar el arte final tras elegir perspectiva.
+- Las pruebas automatizadas de sintaxis y archivos no sustituyen las pruebas reales en Android y Safari iOS.
+- La selfie queda en el dispositivo, nunca se sube a GitHub.
+
+Visual in this file was generated with Microsoft Copilot.
