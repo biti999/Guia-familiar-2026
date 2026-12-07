@@ -1,0 +1,15 @@
+OPERACION MALETAS V2 - PRUEBA INDEPENDIENTE
+
+INSTALACION SIN PYTHON
+1. Extrae el ZIP.
+2. En tu repositorio Guia-familiar-2026 crea una carpeta operacion-maletas.
+3. Sube TODOS los archivos del ZIP dentro de esa carpeta, manteniendo assets/.
+4. Abre https://biti999.github.io/Guia-familiar-2026/operacion-maletas/
+5. No sustituyas los archivos de la guia principal ni de juegos-prueba.
+6. Carga una vez con conexion y despues prueba en modo avion.
+
+MEJORAS: un nivel largo de 9000 unidades dividido en cuatro zonas, 28 maletas (22 obligatorias), 16 zachos de labranza como obstaculos comicos, 32 cintas, fisica de salto, checkpoints, progreso, pantalla completa, selfie local, controles tactiles, tres dificultades.
+
+LIMITES: version jugable de evaluacion, no juego comercial terminado; imagen del aeropuerto procede de una ilustracion conceptual y puede incluir elementos de interfaz dibujados. No se han realizado pruebas fisicas en Safari ni Android. Duracion objetivo de 5 a 7 minutos sujeta a pruebas, no garantizada.
+
+Visual in this file was generated with Microsoft Copilot.
