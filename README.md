@@ -58,3 +58,9 @@ Visuales incluidos: generados con Microsoft Copilot.
 **Importante**: paquete grande, ~450 MB de multimedia. Para subir a GitHub usa Git local o GitHub Desktop; la subida web de muchos archivos grandes puede fallar. Ningún archivo individual supera 100 MB. El ZIP es para extraer; no subir el ZIP como página. Prueba offline en móvil real, especialmente Safari iOS y almacenamiento disponible. Las imágenes generadas son ilustraciones sintéticas representativas, no fotografías documentales originales de los lugares.
 
 Visual in this file was generated with Microsoft Copilot.
+
+### Cambios v1.6 (parche)
+- Berlín · Conoce la ciudad dividido en 11 subsecciones, lectura Anterior/Siguiente y Continuar leyendo.
+- Mensajes de error del reproductor más específicos.
+- Caché de aplicación actualizada a v1.6 sin eliminar la caché multimedia.
+- Se preservan las rutas y archivos de V1.5. Requiere que los medios estén publicados en GitHub Pages.

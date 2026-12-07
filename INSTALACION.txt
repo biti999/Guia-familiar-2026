@@ -6,3 +6,10 @@ V1.5 DE PRUEBAS - INSTALACION
 5. Comprueba Actions de GitHub Pages y prueba en incógnito primero.
 6. En el móvil: abre un podcast/vídeo y pulsa Guardar offline con Wi-Fi; luego prueba en modo avión.
 7. La versión anterior estable debe conservarse en una rama o copia antes de sustituirla.
+
+V1.6 - PARCHE SOBRE V1.5
+Sustituye solamente app.js, data.js, media.js, styles.css y service-worker.js por los de este paquete.
+NO borres assets/, media/, manifest.webmanifest, quiz-data.js ni los demas archivos de V1.5.
+Este paquete no incluye audios, videos ni imagenes. Las rutas siguen siendo las mismas.
+La nueva seccion Guía > Berlín muestra 11 subsecciones y guarda la ultima leida.
+La reproduccion multimedia sigue necesitando que los archivos existan realmente en media/audio y media/video.
