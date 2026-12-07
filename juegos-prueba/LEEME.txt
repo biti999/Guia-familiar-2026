@@ -1,24 +1,22 @@
-PAZOS ADVENTURE IN BERLIN - COMPARATIVA DE DOS JUEGOS
+PAZOS ADVENTURE IN BERLIN - EDICIÓN HD COMPARATIVA V2
 
-Este ZIP contiene dos versiones independientes jugables:
-- plataformas.html: plataformas 2.5D
-- rpg-cenital.html: RPG cenital
-- index.html: selector entre ambas
+INSTRUCCIONES
+1. Descomprime este ZIP. Dentro están index.html, plataformas.html, rpg-cenital.html, game.js, style.css, sw.js, manifest.webmanifest y assets/.
+2. En GitHub, dentro de la carpeta juegos-prueba, sustituye los archivos existentes por los del ZIP, incluidos todos los de assets/. No cambies la guía principal.
+3. Comprueba que el despliegue de GitHub Pages esté verde y abre https://biti999.github.io/Guia-familiar-2026/juegos-prueba/
+4. Para evitar la caché antigua, prueba primero en incógnito. Después actualiza la PWA.
+5. Abre cada juego, pulsa Pantalla completa y gira el móvil en horizontal. Descarga el juego una vez conectado para que el Service Worker guarde sus recursos y prueba el modo avión.
 
-Cada versión tiene siete capítulos, coleccionables, obstáculos, pregunta final de capítulo, progresión, tres dificultades, selfie local en IndexedDB, guardado independiente en localStorage, controles táctiles y teclado, pantalla completa donde lo permite el navegador y final Gobolen/Caldopu.
+MEJORAS SOBRE EL PROTOTIPO
+- Personaje ilustrado con sprites de caminar, saltar, celebrar y recoger objetos.
+- Objetos ilustrados, enemigos móviles, colisiones, vidas y puntos.
+- Plataformas: aceleración, salto, gravedad, plataformas elevadas y cámara lateral.
+- RPG cenital: desplazamiento en cuatro direcciones, NPC final, coleccionables y pregunta de capítulo.
+- Siete escenarios diferenciados, dificultad, progreso local, selfie IndexedDB, controles táctiles y pantalla completa cuando el navegador lo permite.
+- Final familiar con Gobolen y Caldopu.
 
-INSTALACIÓN SIN PYTHON
-1. Descomprime todo el ZIP.
-2. En GitHub crea una carpeta 'juegos-prueba' en tu repositorio de Guia-familiar-2026.
-3. Sube el contenido de este ZIP DENTRO de esa carpeta, sin cambiar nombres ni rutas.
-4. Abre https://biti999.github.io/Guia-familiar-2026/juegos-prueba/
-5. Abre ambas versiones desde el selector. No sustituyas la Home ni el juego anterior hasta elegir.
-6. Carga una vez con conexión; luego activa modo avión y prueba. La PWA cachea los 14 fondos y el código.
-
-NOTAS HONESTAS
-- Se trata de dos versiones jugables de evaluación, no un juego comercial terminado. Los 7 capítulos están disponibles, pero comparten un motor y un bucle de misión con variaciones visuales, no son siete campañas con mecánicas totalmente distintas.
-- Los fondos son ilustraciones generadas, estiradas para ajustarse al lienzo, y pueden presentar deformaciones. Se debe refinar el arte final tras elegir perspectiva.
-- Las pruebas automatizadas de sintaxis y archivos no sustituyen las pruebas reales en Android y Safari iOS.
-- La selfie queda en el dispositivo, nunca se sube a GitHub.
-
-Visual in this file was generated with Microsoft Copilot.
+LIMITACIONES HONESTAS
+- No es un clon ni un juego con el contenido o propiedad intelectual de Metal Slug o Pokémon. Es una aventura original inspirada en la fluidez de los juegos de acción lateral y la exploración RPG cenital.
+- Son dos versiones jugables de evaluación gráfica y mecánica. Los siete capítulos tienen distintos escenarios, objetos y preguntas, pero aún comparten un patrón de misión. No son siete niveles comerciales completamente diferentes.
+- No se ha realizado una prueba física en iPhone y Android; comprueba controles, orientación y modo avión.
+- Los recursos visuales fueron generados con Microsoft Copilot. Visual in this file was generated with Microsoft Copilot.
