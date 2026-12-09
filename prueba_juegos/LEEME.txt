@@ -1,0 +1,23 @@
+PAZOS ADVENTURE IN BERLIN - CONTROL DE CAMBIOS CONSOLIDADO (PRUEBAS)
+
+INSTALACION SIN PYTHON
+1. Descomprime este ZIP.
+2. Sube todos sus archivos a una carpeta NUEVA llamada pazos-aventura-completa en GitHub, conservando assets/.
+3. Abre https://biti999.github.io/Guia-familiar-2026/pazos-aventura-completa/
+4. No sustituyas la guia ni la version anterior del juego.
+5. Carga conectado, luego prueba en modo avion. Para verificar caché, abre una segunda vez sin conexión.
+
+INCLUIDO
+- 7 capitulos de plataformas, 7 escenarios diferenciados, 4 zonas por capitulo.
+- Sin pantalla modal al cambiar de zona, checkpoints automaticos.
+- Recorrido largo, 28 objetos por capitulo, 12 necesarios para finalizar, zachos animados, cintas y plataformas.
+- Personaje animado, selfies locales, botones XXL verticales y transparentes horizontales, pantalla completa donde se permita.
+- Tres dificultades, puntuacion, desbloqueo progresivo, pausa, modo offline, final Gobolen/Caldopu.
+
+LIMITACIONES IMPORTANTES
+- Candidato de pruebas: comparte un motor y patrones de obstáculos entre los 7 capitulos. No es un producto al 92 por ciento de calidad grafica certificado.
+- No probado fisicamente en iPhone/Android. Fullscreen puede estar limitado por Safari.
+- Los fondos son ilustraciones generadas, no fotografías de archivo.
+- La selfie se guarda localmente en el navegador y se puede borrar desde el menú.
+
+Visual in this file was generated with Microsoft Copilot.
