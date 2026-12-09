@@ -1,0 +1,13 @@
+MEJORA DE VISIBILIDAD DE PLATAFORMAS - VERSIÓN DE PRUEBA
+
+- Cintas con cuerpo metálico azul acero, rodillos circulares y sombra inferior.
+- Plano superior con borde blanco y amarillo de alto contraste, exactamente a la altura de colisión.
+- Flechas de movimiento en el costado, no sobre el plano de aterrizaje.
+- No se modifica la física ni los siete capítulos, checkpoints, controles ni selfie.
+- Nueva versión de caché para actualización offline.
+
+INSTALACIÓN SIN PYTHON
+Extrae este ZIP y sube todos sus archivos a la misma carpeta del juego consolidado en GitHub, sustituyendo los anteriores. Conserva la estructura assets/.
+Prueba primero en incógnito y luego con modo avión tras abrir conectado.
+
+Visual in this file was generated with Microsoft Copilot.
