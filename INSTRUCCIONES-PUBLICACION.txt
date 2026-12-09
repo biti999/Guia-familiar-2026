@@ -1,0 +1,22 @@
+GUÍA FAMILIAR BERLÍN · ACTUALIZACIÓN DE RAÍZ RC1
+
+ESTE ZIP SOLO CONTIENE ARCHIVOS DE LA RAÍZ. NO CONTIENE NI MODIFICA LAS CARPETAS media, assets, pazos-adventure, Audio, video, juegos-prueba o prueba_juegos.
+
+1. Haz copia del repositorio actual o conserva el ZIP que descargaste.
+2. Sube a la RAÍZ los archivos de este ZIP y sustituye los del mismo nombre.
+3. NO borres las carpetas. No subas este ZIP como archivo: descomprímelo y sube su contenido.
+4. Confirma que GitHub Pages termina el despliegue.
+5. Abre en incógnito; comprueba tarjeta Pazos Adventure junto a Quiz y selector Aa sin números.
+6. Comprueba podcast, videoguía, favoritos, guía, juego y modo avión.
+
+LIMPIEZA SUGERIDA (NO AUTOMÁTICA)
+- INSTALAR_V17.py: instalador antiguo, no necesario para la web publicada.
+- INSTALACION.txt: instrucciones antiguas, puedes archivar fuera del repositorio.
+- LEEME.txt: instrucciones de un parche previo, puedes archivar.
+- pazos-adventure.js y pazos-adventure.css: prototipo flotante antiguo, ahora no se carga desde index.html; borra SOLO tras comprobar que no hay referencias activas y que el juego de la carpeta pazos-adventure/ funciona.
+- juegos-prueba/ y prueba_juegos/: carpetas de prototipos, puedes retirarlas en otra limpieza DESPUÉS de confirmar que no se enlazan desde ningún sitio.
+- Audio/ y video/: inspecciona primero; no borrar sin verificar si son duplicados y si tienen enlaces.
+
+CONSERVAR: app.js, data.js, index.html, integracion-final.js, media.js, media-metadata.json, quiz-data.js, service-worker.js, styles.css, manifest.webmanifest, offline.html, assets/, media/, pazos-adventure/.
+
+No se ha probado en dispositivos físicos; RC1 pendiente de validación.
