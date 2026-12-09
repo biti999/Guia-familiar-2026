@@ -1,9 +1,14 @@
-V1.7 SIN PYTHON
+INTEGRACIÓN DE CIERRE - NO ES LA VERSIÓN FINAL COMPLETA
 
-Sube a la raiz de GitHub los archivos index.html, service-worker.js, pazos-adventure.js, pazos-adventure.css y la carpeta assets/covers con sus 16 imagenes. No borres ni sustituyas app.js, data.js, media.js, quiz-data.js, styles.css ni media/.
+Este parche añade una tarjeta Pazos Adventure al lado del Quiz y sustituye la interacción de Aa por un selector táctil sin números. No contiene la guía completa ni el videojuego aprobado.
 
-Este paquete se ha preparado sobre el index.html y service-worker.js disponibles de la base V1.5. Si tu V1.6 tiene cambios adicionales en esos dos archivos, comprueba antes de sustituirlos para no perderlos.
+1. Coloca integracion-final.js en la raíz de la guía.
+2. En el index.html ACTUAL publicado, justo antes de </body>, añade:
+   <script src="integracion-final.js"></script>
+3. El juego aprobado debe estar publicado en /pazos-adventure/ con su index.html y sus assets. No subas un juego antiguo.
+4. Incrementa la versión de caché del service worker actual e incluye integracion-final.js en la lista de precarga, si utilizas precarga.
+5. No borres la carpeta media ni los datos de los familiares.
 
-La version V1.7 incluye el juego con 7 niveles, selfie local y portadas multimedia. Comprueba el modo avion en el movil antes de compartir con la familia.
-
-Visual in this file was generated with Microsoft Copilot.
+PENDIENTE PARA UNA RC FINAL REAL:
+- Disponer de una copia completa y actual del repositorio, incluido el juego aprobado y sus assets.
+- Probar en Android/iPhone, offline, descargas, accesibilidad y actualización de caché.
