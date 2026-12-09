@@ -1,0 +1,17 @@
+VERSIÓN DE PRUEBA CON MEJORAS DE JUGABILIDAD
+
+- Mantiene los siete capítulos, cuatro zonas por capítulo, plataformas de alto contraste, selfies y controles.
+- Salto tolerante: memoria breve de pulsación y tiempo de gracia al abandonar una plataforma.
+- Cámara con seguimiento suave.
+- Tres tipos de zachos: corredor, saltarín y dormilón.
+- Coleccionables especiales con puntos extra, cuatro secretos por capítulo, partículas al recoger.
+- Checkpoints con banderines visibles.
+- Resultados con medalla, tiempo y secretos.
+- Modo accesible opcional con mayor tolerancia de colisiones.
+- Caché offline versionada.
+
+INSTALACIÓN: descomprime y sube todos los archivos y assets/ a la carpeta del juego consolidado en GitHub. No requiere Python. No sustituye la guía familiar principal.
+
+PRUEBAS PENDIENTES: equilibrio real de dificultad, funcionamiento táctil en iOS/Android, progreso y modo avión.
+
+Visual in this file was generated with Microsoft Copilot.
